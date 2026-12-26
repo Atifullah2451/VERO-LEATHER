@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "VERO LEATHER",
+    "slug": "vero-leather",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "veroleather",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "icon": "./assets/icon.jpg",
+    "splash": {
+      "image": "./assets/splash.jpg",
+      "resizeMode": "cover",
+      "backgroundColor": "#2B1D16"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.veroleather.app"
+    },
+    "android": {
+      "package": "com.veroleather.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.jpg",
+        "backgroundColor": "#2B1D16"
+      }
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "VERO LEATHER uses your photo library to update your account profile picture."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

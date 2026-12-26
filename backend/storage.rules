@@ -1,0 +1,46 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    // Default deny everything not explicitly allowed
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isValidImage() {
+      return request.resource != null
+        && request.resource.size > 0
+        && request.resource.size <= 5 * 1024 * 1024
+        && request.resource.contentType.matches('image/(jpeg|jpg|png|webp)');
+    }
+
+    function isVerifiedAdmin() {
+      return isSignedIn()
+        && request.auth.token.email_verified == true
+        && request.auth.token.email == 'atifullah7387@gmail.com';
+    }
+
+    // User profile pictures: strictly isolated to the owning user
+    match /users/{userId}/profile/{fileName} {
+      allow read: if isSignedIn() && request.auth.uid == userId;
+      allow write: if isSignedIn()
+        && request.auth.uid == userId
+        && isValidImage()
+        && fileName.size() <= 100
+        && fileName.matches('^[a-zA-Z0-9_\\-\\.]+$');
+      allow delete: if isSignedIn() && request.auth.uid == userId;
+    }
+
+    // Catalog product photography: publicly readable, verified admin writable
+    match /products/{productId}/{fileName} {
+      allow read: if true;
+      allow write: if isVerifiedAdmin()
+        && isValidImage()
+        && fileName.size() <= 100;
+      allow delete: if isVerifiedAdmin();
+    }
+  }
+}

@@ -1,0 +1,83 @@
+import type { Category, Product } from '../types';
+
+export const CATEGORIES: Category[] = [
+  {
+    id: 'cat-jackets',
+    name: 'Leather Jackets',
+    slug: 'leather-jackets',
+    gender: 'unisex',
+    description: 'Tailored full-grain lambskin and calfskin outerwear with antique brass hardware.',
+    imageKey: 'jackets',
+    sortOrder: 1,
+  },
+  {
+    id: 'cat-bags',
+    name: 'Leather Bags',
+    slug: 'leather-bags',
+    gender: 'unisex',
+    description: 'Structured totes, weekenders, and briefcases crafted from Tuscan saddle leather.',
+    imageKey: 'bags',
+    sortOrder: 2,
+  },
+  {
+    id: 'cat-shoes',
+    name: 'Leather Shoes',
+    slug: 'leather-shoes',
+    gender: 'unisex',
+    description: 'Goodyear-welted Chelsea boots, penny loafers, and architectural flats.',
+    imageKey: 'shoes',
+    sortOrder: 3,
+  },
+  {
+    id: 'cat-belts',
+    name: 'Leather Belts',
+    slug: 'leather-belts',
+    gender: 'unisex',
+    description: 'Single-piece vegetable-tanned bridle straps finished with solid brushed brass.',
+    imageKey: 'wallets',
+    sortOrder: 4,
+  },
+  {
+    id: 'cat-wallets',
+    name: 'Leather Wallets',
+    slug: 'leather-wallets',
+    gender: 'unisex',
+    description: 'Slim saddle-stitched bifolds, cardholders, and continental zip organizers.',
+    imageKey: 'wallets',
+    sortOrder: 5,
+  },
+];
+
+export const INITIAL_PRODUCTS: Product[] = [
+  { id: 'm-jkt-01', name: 'Siena Cropped Moto Jacket', description: 'Cropped black leather moto jacket with wide notched lapels, a diagonal front zip, silver-tone snaps, and two zip pockets.', material: 'Black Leather', category: 'Leather Jackets', gender: 'men', price: 685, sizes: ['S', 'M', 'L', 'XL'], colors: ['Obsidian Black', 'Dark Espresso', 'Cognac'], stock: 14, images: ['products/m-jkt-01-obsidian-black.jpg'], featured: true, newArrival: true, createdAt: '2026-12-10T10:00:00Z' },
+  { id: 'm-jkt-02', name: 'Bologna Suede Field Jacket', description: 'Unstructured four-pocket field silhouette in water-repellent calf suede. Horn buttons and reinforced internal welt seams make it ideal across seasons.', material: 'Full-Grain Calf Suede', category: 'Leather Jackets', gender: 'men', price: 740, sizes: ['S', 'M', 'L', 'XL'], colors: ['Saddle Brown', 'Olive', 'Espresso'], stock: 9, images: ['products/m-jkt-02-saddle-brown.png'], featured: true, newArrival: false, createdAt: '2026-11-28T10:00:00Z' },
+  { id: 'm-jkt-03', name: 'Verona Burgundy Moto Jacket', description: 'Burgundy leather moto jacket with wide notched lapels, a diagonal front zip, snap shoulder tabs, and zip pockets.', material: 'Burgundy Leather', category: 'Leather Jackets', gender: 'men', price: 890, sizes: ['M', 'L', 'XL'], colors: ['Burgundy', 'Dark Espresso', 'Walnut'], stock: 6, images: ['products/m-jkt-03-burgundy.jpg'], featured: false, newArrival: true, createdAt: '2026-12-05T10:00:00Z' },
+  { id: 'm-sho-01', name: 'Firenze Chelsea Boot', description: 'Hand-burnished calfskin Chelsea boot constructed on a 360-degree Goodyear welt with stacked leather heel and Italian rubber forepart sole.', material: 'Burnished Box Calfskin', category: 'Leather Shoes', gender: 'men', price: 395, sizes: ['40', '41', '42', '43', '44', '45'], colors: ['Cognac', 'Dark Espresso', 'Obsidian Black'], stock: 18, images: ['products/m-sho-01-dark-espresso.png', 'products/m-sho-01-cognac.jpg'], featured: true, newArrival: true, createdAt: '2026-12-12T10:00:00Z' },
+  { id: 'm-sho-02', name: 'Milano Croc-Embossed Chelsea Boot', description: 'Black croc-embossed leather Chelsea boot with elastic side panels, a pull tab, pointed toe, and low block heel.', material: 'Croc-Embossed Leather', category: 'Leather Shoes', gender: 'men', price: 325, sizes: ['40', '41', '42', '43', '44'], colors: ['Black', 'Espresso', 'Oxblood'], stock: 15, images: ['products/m-sho-02-black.jpg'], featured: true, newArrival: false, createdAt: '2026-11-18T10:00:00Z' },
+  { id: 'm-sho-03', name: 'Como Cap-Toe Oxford', description: 'Black leather cap-toe Oxford with closed lacing, a stitched toe cap, and low stacked heel.', material: 'Black Calfskin', category: 'Leather Shoes', gender: 'men', price: 420, sizes: ['41', '42', '43', '44', '45'], colors: ['Obsidian Black', 'Walnut'], stock: 7, images: ['products/m-sho-03-obsidian-black.jpg'], featured: false, newArrival: false, createdAt: '2026-10-30T10:00:00Z' },
+  { id: 'm-blt-01', name: 'Bridle Brass Belt 35mm', description: 'Cut from a 4mm thick strip of English bridle leather with hand-burnished edges and a solid sand-cast brushed brass roller buckle.', material: 'Full-Grain Bridle Leather', category: 'Leather Belts', gender: 'men', price: 115, sizes: ['30', '32', '34', '36', '38'], colors: ['Dark Espresso', 'Cognac', 'Obsidian Black'], stock: 28, images: ['products/m-blt-01-cognac.png', 'products/m-blt-01-dark-espresso.jpg'], featured: true, newArrival: false, createdAt: '2026-11-22T10:00:00Z' },
+  { id: 'm-blt-02', name: 'Reversible Dress Belt 30mm', description: 'Dual-toned calfskin dress belt offering espresso on one side and obsidian black on the reverse, secured with a sleek satin palladium pin buckle.', material: 'Smooth Italian Calfskin', category: 'Leather Belts', gender: 'men', price: 130, sizes: ['30', '32', '34', '36', '38'], colors: ['Black', 'Espresso'], stock: 22, images: ['products/m-blt-02-espresso.png', 'products/m-blt-02-black.jpg'], featured: false, newArrival: true, createdAt: '2026-12-08T10:00:00Z' },
+  { id: 'm-blt-03', name: 'Riva Black Buckle Belt', description: 'Smooth black leather belt with stitched edges and a polished silver-tone rectangular pin buckle.', material: 'Smooth Black Leather', category: 'Leather Belts', gender: 'men', price: 125, sizes: ['32', '34', '36', '38'], colors: ['Black', 'Saddle Brown', 'Tan'], stock: 16, images: ['products/m-blt-03-black.jpg'], featured: false, newArrival: false, createdAt: '2026-10-14T10:00:00Z' },
+  { id: 'm-wlt-01', name: 'Heritage Saddle Bifold', description: 'Minimalist bifold saddle-stitched by hand with waxed linen thread. Holds eight cards, flat currency notes, and two hidden receipt pockets.', material: 'Tuscan Vachetta Leather', category: 'Leather Wallets', gender: 'men', price: 145, sizes: ['One Size'], colors: ['Cognac', 'Dark Espresso', 'Obsidian Black'], stock: 34, images: ['products/m-wlt-01-cognac.png'], featured: true, newArrival: true, createdAt: '2026-12-14T10:00:00Z' },
+  { id: 'm-wlt-02', name: 'Slim Folio Cardholder', description: 'Ultra-thin everyday pocket silhouette with four angled card slots and a central folded-bill chamber. Built with RFID shielding lining.', material: 'Full-Grain Smooth Calf', category: 'Leather Wallets', gender: 'men', price: 85, sizes: ['One Size'], colors: ['Dark Espresso', 'Cognac', 'Midnight Navy'], stock: 42, images: ['products/m-wlt-02-dark-espresso.png'], featured: false, newArrival: true, createdAt: '2026-12-09T10:00:00Z' },
+  { id: 'm-wlt-03', name: 'Passport Travel Organizer', description: 'Structured travel sleeve sized for a passport, boarding passes, four cards, and a brass travel pen loop. Ideal for frequent international flights.', material: 'Pebbled Grain Calfskin', category: 'Leather Wallets', gender: 'men', price: 175, sizes: ['One Size'], colors: ['Walnut', 'Black'], stock: 19, images: ['products/m-wlt-03-walnut.png'], featured: false, newArrival: false, createdAt: '2026-11-02T10:00:00Z' },
+  { id: 'm-bag-01', name: 'Toscana Weekender Duffle', description: 'Cabin-friendly weekend holdall crafted from rich cognac saddle leather with solid brass feet, detachable padded strap, and raw cotton canvas lining.', material: 'Full-Grain Saddle Cowhide', category: 'Leather Bags', gender: 'men', price: 580, sizes: ['45L'], colors: ['Cognac', 'Dark Espresso', 'Obsidian Black'], stock: 11, images: ['products/m-bag-01-cognac.png'], featured: true, newArrival: true, createdAt: '2026-12-15T10:00:00Z' },
+  { id: 'm-bag-02', name: 'Navigli Leather Briefcase', description: 'Slim architectural folio with a suspended 15-inch laptop compartment, concealed magnetic front slip pocket, and luggage trolley pass-through.', material: 'Smooth Bridle Calfskin', category: 'Leather Bags', gender: 'men', price: 495, sizes: ['15-Inch'], colors: ['Dark Espresso', 'Walnut', 'Black'], stock: 13, images: ['products/m-bag-02-dark-espresso.png'], featured: true, newArrival: false, createdAt: '2026-11-26T10:00:00Z' },
+  { id: 'm-bag-03', name: 'Cortina Sling Messenger', description: 'Compact urban crossbody designed for essentials, notebook, and compact camera. Features rapid-release antique brass buckle and rear zip pocket.', material: 'Oil-Tanned Full-Grain Leather', category: 'Leather Bags', gender: 'men', price: 310, sizes: ['One Size'], colors: ['Saddle Brown', 'Espresso'], stock: 17, images: ['products/m-bag-03-saddle-brown.png'], featured: false, newArrival: false, createdAt: '2026-10-25T10:00:00Z' },
+  { id: 'w-jkt-01', name: 'Amalfi Belted Leather Trench', description: 'Fluid mid-length trench tailored from featherweight butter-soft lambskin with clean lapel lines, storm welt shoulders, and a removable tie belt.', material: '100% Italian Lambskin', category: 'Leather Jackets', gender: 'women', price: 820, sizes: ['XS', 'S', 'M', 'L'], colors: ['Dark Espresso', 'Cognac', 'Obsidian Black'], stock: 10, images: ['products/w-jkt-01-dark-espresso.png'], featured: true, newArrival: true, createdAt: '2026-12-11T10:00:00Z' },
+  { id: 'w-jkt-02', name: 'Brera Cropped Blazer', description: 'Sharp single-breasted blazer featuring sculpted shoulders, natural horn buttons, and crisp topstitched seams that dress up denim or silk tailoring.', material: 'Supple Nappa Calfskin', category: 'Leather Jackets', gender: 'women', price: 640, sizes: ['XS', 'S', 'M', 'L'], colors: ['Espresso', 'Warm Sand', 'Black'], stock: 12, images: ['products/w-jkt-02-espresso.png'], featured: true, newArrival: false, createdAt: '2026-11-29T10:00:00Z' },
+  { id: 'w-jkt-03', name: 'Ravello Collarless Jacket', description: 'Minimalist boxy silhouette stripped of excess hardware for pure leather drape. Concealed zip placket and softly rounded sleeves.', material: 'Pebbled Lambskin', category: 'Leather Jackets', gender: 'women', price: 590, sizes: ['XS', 'S', 'M', 'L'], colors: ['Taupe', 'Burgundy'], stock: 8, images: ['products/w-jkt-03-taupe.png'], featured: false, newArrival: true, createdAt: '2026-12-03T10:00:00Z' },
+  { id: 'w-sho-01', name: 'Portofino Block Heel Boot', description: 'Ankle-hugging sock-fit silhouette crafted in glove-soft calfskin with a stable 55mm architectural stacked wooden heel and leather insole.', material: 'Glove-Soft Italian Calfskin', category: 'Leather Shoes', gender: 'women', price: 365, sizes: ['36', '37', '38', '39', '40', '41'], colors: ['Dark Espresso', 'Obsidian Black', 'Cognac'], stock: 16, images: ['products/w-sho-01-dark-espresso.png'], featured: true, newArrival: true, createdAt: '2026-12-06T10:00:00Z' },
+  { id: 'w-sho-02', name: 'Lucca Bit Loafer', description: 'Heritage horsebit flat loafer featuring a collapsible heel for effortless slip-on wear and supple vegetable-tanned kidskin lining.', material: 'Smooth Calfskin', category: 'Leather Shoes', gender: 'women', price: 295, sizes: ['36', '37', '38', '39', '40'], colors: ['Oxblood', 'Espresso', 'Black'], stock: 21, images: ['products/w-sho-02-oxblood.png'], featured: false, newArrival: false, createdAt: '2026-11-15T10:00:00Z' },
+  { id: 'w-sho-03', name: 'Torino Riding Boot', description: 'Knee-high heritage boot tailored with subtle ankle shaping, interior full-length brass zip, and durable stitched storm welt.', material: 'Full-Grain Saddle Calf', category: 'Leather Shoes', gender: 'women', price: 540, sizes: ['36', '37', '38', '39', '40', '41'], colors: ['Cognac', 'Dark Espresso'], stock: 7, images: ['products/w-sho-03-cognac.png'], featured: false, newArrival: false, createdAt: '2026-10-20T10:00:00Z' },
+  { id: 'w-blt-01', name: 'Aurelia Wide Buckle Belt', description: 'Dark espresso leather belt with stitched edges and a broad brushed silver-tone rectangular buckle.', material: 'Dark Espresso Leather', category: 'Leather Belts', gender: 'women', price: 98, sizes: ['XS/S', 'M/L', 'XL'], colors: ['Dark Espresso', 'Cognac', 'Obsidian Black'], stock: 30, images: ['products/w-blt-01-dark-espresso.jpg'], featured: false, newArrival: true, createdAt: '2026-12-07T10:00:00Z' },
+  { id: 'w-blt-02', name: 'Capri Knotted Waist Belt', description: 'Self-tying supple wrap belt handmade from double-faced nappa leather with clean painted edges for cinched dresses and oversized blazers.', material: 'Double-Faced Nappa Leather', category: 'Leather Belts', gender: 'women', price: 110, sizes: ['S/M', 'L/XL'], colors: ['Warm Sand', 'Espresso'], stock: 20, images: ['products/w-blt-02-warm-sand.png'], featured: false, newArrival: false, createdAt: '2026-11-11T10:00:00Z' },
+  { id: 'w-wlt-01', name: 'Modena Continental Wallet', description: 'Generous accordion-gusset wallet with twelve card slots, zipped coin compartment, and smooth antique brass wrap-around zipper.', material: 'Pebbled Italian Calfskin', category: 'Leather Wallets', gender: 'women', price: 190, sizes: ['One Size'], colors: ['Cognac', 'Burgundy', 'Obsidian Black'], stock: 24, images: ['products/w-wlt-01-cognac.png'], featured: true, newArrival: false, createdAt: '2026-11-24T10:00:00Z' },
+  { id: 'w-wlt-02', name: 'Solari Flap Card Case', description: 'Envelope-inspired snap card case sized effortlessly for evening clutches. Hand-painted raw edges and softly embossed brand crest.', material: 'Box Calfskin', category: 'Leather Wallets', gender: 'women', price: 95, sizes: ['One Size'], colors: ['Warm Sand', 'Espresso', 'Oxblood'], stock: 32, images: ['products/w-wlt-02-warm-sand.png'], featured: false, newArrival: true, createdAt: '2026-12-04T10:00:00Z' },
+  { id: 'w-bag-01', name: 'Palazzo Structured Tote', description: 'Our signature day tote sculpted from cognac pebbled calfskin with rolled top handles, turn-lock flap closure, and suede-lined dual compartments.', material: 'Full-Grain Tuscan Calfskin', category: 'Leather Bags', gender: 'women', price: 485, sizes: ['Medium', 'Large'], colors: ['Cognac', 'Dark Espresso', 'Warm Sand'], stock: 15, images: ['products/w-bag-01-cognac.png'], featured: true, newArrival: true, createdAt: '2026-12-16T10:00:00Z' },
+  { id: 'w-bag-02', name: 'Veneto Saddle Crossbody', description: 'Equestrian half-moon crossbody with solid brass collar-stud strap adjuster, rear slip pocket, and soft lambskin gusset lining.', material: 'Vegetable-Tanned Saddle Leather', category: 'Leather Bags', gender: 'women', price: 360, sizes: ['One Size'], colors: ['Saddle Brown', 'Obsidian Black', 'Burgundy'], stock: 19, images: ['products/w-bag-02-saddle-brown.png'], featured: true, newArrival: false, createdAt: '2026-11-30T10:00:00Z' },
+  { id: 'w-bag-03', name: 'Garda Woven Top-Handle', description: 'Intricately hand-woven shoulder bag featuring a slouchy sculptural profile and removable leather zip pouch inside.', material: 'Soft Intrecciato Lambskin', category: 'Leather Bags', gender: 'women', price: 520, sizes: ['One Size'], colors: ['Espresso', 'Taupe'], stock: 8, images: ['products/w-bag-03-espresso.png'], featured: false, newArrival: true, createdAt: '2026-12-13T10:00:00Z' },
+];
+
+export const ALL_SIZES = Array.from(new Set(INITIAL_PRODUCTS.flatMap((p) => p.sizes)));
+export const ALL_COLORS = Array.from(new Set(INITIAL_PRODUCTS.flatMap((p) => p.colors))).sort();
